@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BMI CALCULATOR</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>BMI Calculator</h1>
+    <label for="unit">Select Unit:</label>
+    <select id="unit">
+        <option value="metric">Metric</option>
+        <option value="standard">Standard</option>
+    </select>
+
+    <br><br>
+
+    <form id="metricForm">
+        <label for="metricHeight">Height (cm):</label>
+        <input type="number" id="metricHeight" placeholder="Enter height in cm">
+        <br><br>
+        <label for="metricWeight">Weight (kg):</label>
+        <input type="number" id="metricWeight" placeholder="Enter weight in kg">
+        <br><br>
+        <button type="submit">Calculate BMI</button>
+    </form>
+
+    <form id="standardForm">
+        <p>
+        <label for="standardHeightFeet">Height (feet):</label>
+        <input type="number" id="standardHeightFeet" placeholder="Enter height in feet">
+        <label for="standardHeightInches">(inches):</label>
+        <input type="number" id="standardHeightInches" placeholder="Enter height in inches"></p>
+        <label for="standardWeight">Weight (lbs):</label>
+        <input type="number" id="standardWeight" placeholder="Enter weight in pounds">
+        <br><br><br>
+        <button type="submit">Calculate BMI</button>
+    </form>
+
+    <br><br>
+    <div class="result"></div>
+
+    <script src="script.js"></script>
+
+
+</body>
+</html>
